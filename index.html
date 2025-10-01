@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creating a website</title>
+</head>
+<body>
+    <style>
+        .pimg3 {
+            position:relative;
+            opacity:0.70;
+            background-position:center;
+            background-size: cover;
+            background-repeat:no-repeat;
+            background-attachment:fixed;
+
+        }
+        .pimg3 {
+            background-image:url("Badminton.jpg");
+            min-height:100%;
+        }
+        .section {
+            text-align:center;
+            padding:50px 80px;
+        }
+        .section-dark {
+            background-color:#282e34;
+            color:#ddd;
+        }
+        .ptext {
+            position:absolute;
+            top:50%;
+            width:100%;
+            text-align:center;
+            color:#000;
+            font-size:27px;
+            letter-spacing:8px;
+            text-transform:uppercase;
+        }
+        .ptext .border {
+            background-color:#111;
+            color:#fff;
+            padding:20px;
+        }
+        .ptext .border.trans {
+            background-color:transparent;
+        }
+        @media(max-width:568px) {
+            .pimg1 {
+                background-attachment:scroll;
+            }
+        }
+    </style>
+    <!-- Navigation Bar -->
+    <nav style="width:100%; background:#222; padding:16px 0; text-align:center; margin-bottom:30px;">
+        <a href="#home" style="color:#fff;">Home</a>
+        <a href="#pranav" style="color:#fff;">Pranav About Me</a>
+    </nav>
+    <span id="home" class="border trans" style="font-size:40px;">
+        <center>Website on sports</center>
+    </span><br>
+    <section class="section section-dark">
+        <h2>Section one</h2>
+        <p>Web development is the work involved in developing a web site for the internet or an intranet(a private network).</p>
+    </section>
+    <!-- Pranav About Me Section -->
+    <section id="pranav" class="section section-dark">
+        <h2 style="font-size:40px;">Pranav</h2>
+        <h3>About Me</h3>
+        <p style="font-size:20px;width:700px; ">
+            I’m Pranav Senthil Kumar, a Grade 7 badminton player who’s crazy about the sport. Badminton isn’t just a game for me—it’s where I push myself, learn, and have fun. I look up to players like Lee Chong Wei, and I train hard to get better with every match. Winning feels great, but improving and enjoying the game matters even more. I want to keep playing tougher tournaments, climb the rankings, and make my own mark while having a blast on court.
+        </p>
+    </section>
+    <!-- End Pranav About Me Section -->
+    <div class="pimg3">
+        <div class="ptext">
+            <span class="border trans">
+                Image two Text
+            </span>
+        </div>
+    </div>
+</body>
+</html>
